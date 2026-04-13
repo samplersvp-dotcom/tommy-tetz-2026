@@ -96,7 +96,7 @@ const EntourageSection = () => {
         >
           <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-xl border-4 border-white">
             <img 
-              src="https://res.cloudinary.com/dlcqkfs7p/image/upload/v1772433454/637889366_2652135155143431_5805738247252633129_n_nlg0th.png" 
+              src="https://res.cloudinary.com/dlcqkfs7p/image/upload/q_auto/f_auto/v1776058234/666151537_1270801767926530_7719523578157633291_n_1_eqgrzn.jpg" 
               alt="Entourage Member 1"
               className="w-full h-full object-cover"
             />
